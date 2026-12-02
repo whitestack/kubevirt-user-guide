@@ -1,5 +1,5 @@
 nav:
-  - Architecture: architecture
+  - index.md
   - Cluster Administration: cluster_admin
   - User Workloads: user_workloads
   - Compute: compute

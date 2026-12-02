@@ -1,3 +1,19 @@
+/* Plus Jakarta Sans (Regular) */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./fonts/PlusJakartaSans-Regular.ttf') format('truetype');
+}
+
+/* Host Grotesk (Regular) */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: normal;
+  src: url('./fonts/HostGrotesk-Regular.ttf') format('truetype');
+}
+
 /* Whitestack brand: navy bars, orange accent, neutral grays */
 :root {
   --md-primary-fg-color: #002263;
@@ -7,6 +23,84 @@
   --md-primary-bg-color--light: rgba(255, 255, 255, 0.7);
   --md-accent-fg-color: #ec7a3c;
   --md-typeset-a-color: #c2541a;
+}
+
+/* Footer */
+.md-footer,
+.md-footer-meta {
+  background-color: #002263;
+}
+
+.md-footer {
+  --md-footer-fg-color: #ffffff;
+  --md-footer-fg-color--light: rgba(255, 255, 255, 0.75);
+  --md-footer-fg-color--lighter: rgba(255, 255, 255, 0.5);
+}
+
+.md-footer__title {
+  color: #d9662a;
+  font-family: "Host Grotesk", "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  font-family: 'Host Grotesk', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* code {
+  font-family: sans-serif, monospace;
+} */
+
+/* Neutral headings and orange links (no blue text) */
+.md-typeset h1 {
+  font-size: 2rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.5rem;
+}
+
+.md-typeset h1,
+.md-typeset h2 {
+  color: #000000;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2 {
+  color: #ffffff;
+}
+
+.md-typeset a,
+.md-typeset .admonition a {
+  color: var(--ifm-color-primary);
+}
+
+.md-typeset a:hover,
+[data-md-color-scheme="slate"] .md-typeset a:hover {
+  color: var(--ifm-color-primary-darker);
+  text-decoration: underline;
+}
+
+/* Hyperlink colors */
+.md-typeset a {
+  color: #f26d00;
+}
+
+.md-typeset a:hover {
+  color: #62a7bd;
+  text-decoration: none;
+}
+
+/* Hyperlink colors in dark mode */
+[data-md-color-scheme="slate"] .md-typeset a {
+  color: #ff8433;
+}
+
+[data-md-color-scheme="slate"] .md-typeset a:hover {
+  color: #89ddff;
 }
 
 body[data-md-color-primary] {

@@ -1,17 +1,12 @@
 # Installation
 
-KubeVirt is a virtualization add-on to Kubernetes and this guide assumes
-that a Kubernetes cluster is already installed.
-
-If installed on OKD, the web console is extended for management of
-virtual machines.
+KubeVirt is a virtualization add-on for Kubernetes, and this guide assumes an existing cluster is already in place.
 
 ## Requirements
 
 A few requirements need to be met before you can begin:
 
 -   [Kubernetes](https://kubernetes.io) cluster or derivative
-    (such as [OpenShift](https://github.com/openshift/origin))
     based on a one of the latest three Kubernetes releases that are
     out at the time the KubeVirt release is made.
 -   Kubernetes apiserver must have `--allow-privileged=true` in order to run KubeVirt's privileged DaemonSet.
@@ -177,29 +172,6 @@ All new components will be deployed under the `kubevirt` namespace:
     virt-controller-5d9fc8cf8b-n5trt               1/1       Running       0          1m
     virt-handler-vwdjx                             1/1       Running       0          1m
     ...
-
-## Installing KubeVirt on OKD
-
-The following
-[SCC](https://docs.openshift.com/container-platform/4.10/authentication/managing-security-context-constraints.html)
-needs to be added prior KubeVirt deployment:
-
-    $ oc adm policy add-scc-to-user privileged -n kubevirt -z kubevirt-operator
-
-Once privileges are granted, the KubeVirt can be deployed as described above.
-
-### Web user interface on OKD
-
-No additional steps are required to extend OKD's web console for KubeVirt.
-
-The virtualization extension is automatically enabled when KubeVirt deployment is detected.
-
-### From Service Catalog as an APB
-
-You can find KubeVirt in the OKD Service Catalog and install it from
-there. In order to do that please follow the documentation in the
-KubeVirt APB
-repository.
 
 ## Installing KubeVirt on k3OS
 
